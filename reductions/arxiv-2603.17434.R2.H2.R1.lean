@@ -375,3 +375,4 @@ theorem main : H1 → H2 → OMA.R_arxiv_2603_17434_R2.H2 := by
     · exact h2 z z' hz hz' hne g g' hg hg' i j (by omega) hj)
 
 end OMA.R_arxiv_2603_17434_R2_H2_R1
+-- ci: re-trigger check-proof (comment-only)
